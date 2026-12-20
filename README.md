@@ -1,4 +1,4 @@
-# SOC-Detection-Lab
+# Entra ID Threat Detection & Hunting Lab
 Attacker-informed detection engineering hybrid on-prem AD → Microsoft Sentinel, with attack simulations mapped to MITRE ATT&amp;CK and custom KQL detection rules
 
 Attacker-informed detection engineering. A hands-on lab that streams telemetry from an on-premises Active Directory environment into Microsoft Sentinel, simulates real credential attacks, and detects them with custom KQL analytics rules — every detection mapped to MITRE ATT&CK.
